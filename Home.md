@@ -22,6 +22,8 @@ $ npm install -g bower
 $ npm install -g yo
 ```
 
+## Cloning Scratch
+
 To install generator-scratch clone this repository, enter the directory, and link it to npm:
 
 ```

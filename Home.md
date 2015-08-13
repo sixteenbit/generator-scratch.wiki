@@ -1,6 +1,6 @@
 # Getting Started
 
-## What you'll need
+### What you'll need
 
 **[Node.js](https://nodejs.org/)**
 
@@ -22,7 +22,7 @@ $ npm install -g bower
 $ npm install -g yo
 ```
 
-## Cloning Scratch
+### Cloning Scratch
 
 To install generator-scratch clone this repository, enter the directory, and link it to npm:
 

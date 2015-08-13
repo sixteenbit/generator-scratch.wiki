@@ -2,7 +2,7 @@ Sass development files are located in `assets/css/sass/`. These files are exclud
 
 ### Variables
 
-You can find all the Sass variables in the `assets/css/sass/_settings.scss` file.
+You can find all Sass variables in `assets/css/sass/_settings.scss`.
 
 ### Foundation
 

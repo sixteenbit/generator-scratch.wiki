@@ -4,10 +4,8 @@
 
 **[Node.js](https://nodejs.org/)**
 
-> My preferred method of installing node is through [Homebrew](http://brew.sh/). This allows you to install with the correct permissions.
-
 ```
-$ brew cask install npm
+$ npm install -g npm@latest
 ```
 
 **[Bower](http://bower.io/)**

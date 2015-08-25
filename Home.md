@@ -4,8 +4,10 @@
 
 **[Node.js](https://nodejs.org/)**
 
+Download it from their site or through [Homebrew](http://brew.sh/).
+
 ```
-$ npm install -g npm@latest
+$ brew install npm
 ```
 
 **[Bower](http://bower.io/)**

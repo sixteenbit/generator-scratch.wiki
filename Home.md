@@ -4,7 +4,7 @@
 
 **[Node.js](https://nodejs.org/)**
 
-Download it from their site or through [Homebrew](http://brew.sh/).
+Download from the [Node.js](https://nodejs.org/) site or through [Homebrew](http://brew.sh/).
 
 ```
 $ brew install npm

@@ -4,12 +4,6 @@ To start, open the `Gruntfile.js` located in the root of your theme. Search for 
 
 **Using Browser Sync**
 
-In Terminal run
-
-```
-$ grunt watch
-```
-
 In a different Terminal window or tab run
 
 ```

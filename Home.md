@@ -35,4 +35,8 @@ Finally, in the desired project directory, initiate the generator:
 
 ```
 $ yo scratch
+$ yo scratch:theme
+$ yo scratch:child-theme
+$ yo scratch:f5
+$ yo scratch:f6
 ```

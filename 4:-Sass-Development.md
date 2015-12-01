@@ -2,10 +2,8 @@ Sass development files are located in `assets/css/sass/`. These files are exclud
 
 ### Variables
 
-You can find all Sass variables in `assets/css/sass/_settings.scss`.
+You can find all Sass variables in `assets/css/sass/utils/_variables.scss`.
 
 ### Foundation
 
 Scratch utilizes [Foundation](http://foundation.zurb.com/), a Sass framework. For more information on how to use Foundation, check their [documentation](http://foundation.zurb.com/docs/index.html).
-
-To exclude any Foundation components, comment out any @import in `assets/css/sass/_foundation-components.scss`.

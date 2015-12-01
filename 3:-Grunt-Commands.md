@@ -1,11 +1,11 @@
 ### Core commands
 
-Compile Sass to CSS and minify
+Compile Sass to CSS
 ```
 $ grunt css
 ```
 
-Concatenate scripts and minify
+Concatenate scripts
 ```
 $ grunt js
 ```

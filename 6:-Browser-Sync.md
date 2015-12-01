@@ -13,5 +13,5 @@ $ grunt watch
 In a different Terminal window or tab run
 
 ```
-$ grunt browserSync
+$ grunt sync
 ```

@@ -1,8 +1,6 @@
 Scratch will concatenate and minify all js files within the `assets/js/src/` directory as well as all Foundation scripts.
 
-To exclude any Foundation scripts, you can comment out each script within `Gruntfile.js` on line 36.
-
-### assets/js/src/init.js
+### assets/js/src/_theme.js
 
 DOM-based routing based on http://goo.gl/EUTi53 by Paul Irish
 

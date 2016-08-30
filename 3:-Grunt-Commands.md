@@ -1,28 +1,26 @@
-### Core commands
+# Commands
+
+Initial setup
+```
+$ grunt setup
+```
 
 Compile Sass to CSS
 ```
-$ grunt css
+$ grunt styles
 ```
 
 Concatenate scripts
 ```
-$ grunt js
+$ grunt scripts
 ```
 
-Reload browser upon file changes
+Sync browsers and reload upon file changes
 ```
-$ grunt watch
+$ grunt server
 ```
 
 Copy theme to a versioned release directory and compresses to a zip
 ```
 $ grunt build
-```
-
-### Useful commands
-
-Checks if your NPM or Bower dependencies are out of date.
-```
-$ grunt versioncheck
 ```

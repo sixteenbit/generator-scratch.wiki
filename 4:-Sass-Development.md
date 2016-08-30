@@ -1,8 +1,8 @@
-Sass development files are located in `assets/css/sass/`. These files are excluded when `grunt build` is run.
+Sass development files are located in `assets/sass/`. These files are excluded when `grunt build` is run.
 
 ### Variables
 
-You can find all Sass variables in `assets/css/sass/utils/_variables.scss`.
+You can find all Sass variables in `assets/sass/utils/_variables.scss`.
 
 ### Foundation
 
